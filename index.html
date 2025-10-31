@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Diri - Naufal Syr</title>
+  <style>
+    :root {
+      --primary: #000352;
+      --gradient: linear-gradient(135deg, #000b3d, #000000);
+      --bg: #7decff;
+      --text: #333333;
+      --card: #f7f7ff;
+    }
+
+    body.dark {
+      --primary: #010a3d;
+      --gradient: linear-gradient(135deg, #1f1f3b, #3a3a63);
+      --bg: #000038;
+      --text: #f0f0f0;
+      --card: #000049;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--gradient);
+      color: var(--text);
+      transition: all 0.5s ease;
+    }
+
+    .container {
+      max-width: 900px;
+      background: var(--bg);
+      margin: 50px auto;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      overflow: hidden;
+      animation: fadeIn 1.2s ease;
+      transition: 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      background: var(--gradient);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+    }
+
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 28px;
+    }
+
+    header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    /* Tombol Tema */
+    .theme-toggle {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.3);
+      border: none;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    .content {
+      padding: 30px 40px;
+    }
+
+    h2 {
+      color: var(--primary);
+      border-left: 5px solid var(--primary);
+      padding-left: 10px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .info {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .info div {
+      flex: 1 1 45%;
+      margin-bottom: 10px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 15px;
+      border-radius: 30px;
+      font-weight: 500;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: var(--primary);
+      color: white;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      border-top: 2px solid rgb(255, 255, 255);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .content { padding: 20px; }
+      .info div { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <button class="theme-toggle" id="themeBtn">HYTAM Mode</button>
+      <img src="upload_7aaebc546ba88b070e6accc3d5e4a710_62c9c667-02c2-4bed-b5f8-196512ebc9f3.avif" alt="Foto Profil">
+      <h1>Netral.person</h1>
+      <p>Siswa | Editor | Kreator Digital</p>
+    </header>
+
+    <div class="content">
+      <h2>Propil</h2>
+      <p>
+        HALO REK, kenalin aku <b>Naufal</b> biasa dipanggil <b>Nopal</b>, aku adalah seorang siswa dari sekolah SMK Telekomunikasi DU, aku merupakan seorang yang menyukai tantangan dan hal hal baru. So, Salkenn kang!
+      </p>
+
+      <h2>Inpo priibadi</h2>
+      <div class="info">
+        <div><b>📅 Tanggal Lahir:</b> 20 Maret 2009</div>
+        <div><b>📍 Alamat:</b> dsn. Jarakkulon kec. Jogoroto Kab. Jombang</div>
+        <div><b>📧 Email:</b> snaufal442@gmail.com</div>
+        <div><b>📱 Telepon:</b> +62 858-0881-5010</div>
+      </div>
+
+      <h2>Keterampilan</h2>
+      <div class="skills">
+        <div class="skill">Draw</div>
+        <div class="skill">infografis</div>
+        <div class="skill">PBB</div>
+        <div class="skill">Leadership</div>
+        <div class="skill">Canva</div>
+        <div class="skill">JEK BELAJAR REK</div>
+      </div>
+
+      <h2>Media Sosial</h2>
+      <p>
+        🌐 <a href="https://www.instagram.com/netral.person?igsh=MW1mdG1qanR5N2Q4eg%3D%3D" target="_blank">Instagram</a> |
+      </p>
+    </div>
